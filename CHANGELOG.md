@@ -1,5 +1,26 @@
 ## Changelog
 
+### [v40.43.0 - 2026-10-09](https://github.com/joke2k/faker/compare/v40.42.0...v40.43.0)
+
+* Add `es_CO` bank provider (#2453). Thanks @saratobonr.
+* Add `es_CO` internet provider (#2455). Thanks @saratobonr.
+
+### [v40.42.0 - 2026-10-09](https://github.com/joke2k/faker/compare/v40.41.0...v40.42.0)
+
+* Fix: generate `fa_IR` and `mk_MK` IBANs with the correct BBAN length (#2451). Thanks @anandghegde.
+* Catch `NotImplementedError` when documenting unimplemented formatters (#2461). Thanks @ekanshul.
+* Catch `NotImplementedError` in `Documentor.get_provider_formatters` (#2462). Thanks @kdmadeit.
+
+### [v40.41.0 - 2026-10-05](https://github.com/joke2k/faker/compare/v40.40.0...v40.41.0)
+
+* Fix: update `vi_VN` address formats, administrative units, and postcodes (#2433). Thanks @hmtrii.
+
+### [v40.40.0 - 2026-09-28](https://github.com/joke2k/faker/compare/v40.39.0...v40.40.0)
+
+* Fix: generate valid CNP birth dates in `ro_RO` `ssn()` (#2431). Thanks @chuenchen309.
+* Add boundary tests for `text(max_nb_chars)` (#2439). Thanks @saimoon504.
+* Clarify in the docs that `text()` `max_nb_chars` is an upper bound (#2438). Thanks @saimoon504.
+
 ### [v40.39.0 - 2026-09-14](https://github.com/joke2k/faker/compare/v40.38.0...v40.39.0)
 
 * Fix: compute Norwegian MOD11 check digit so `no_NO` `iban()` passes stdnum validation (#2415). Thanks @CedricConday.
